@@ -1,4 +1,4 @@
-import { ChevronDown } from "lucide-react"
+import { ChevronDown, ExternalLink } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
@@ -27,11 +27,12 @@ export default function Home() {
           </div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-gray-900">Jonathan Manuel Llanos Ruiz</h1>
           <h2 className="text-xl md:text-2xl font-medium mb-6 text-blue-600">
-            Tecnólogo en Análisis y Desarrollo de Software
+            Ingeniero de Sistemas y Tecnólogo en Análisis y Desarrollo de Software
           </h2>
           <p className="text-lg text-gray-700 max-w-2xl mx-auto mb-8">
-            Desarrollador con sólidas habilidades técnicas en desarrollo web, análisis de datos y gestión de bases de
-            datos. Experiencia en liderazgo y gestión de proyectos técnicos.
+            Experiencia en administración funcional de sistemas, soporte técnico y gestión del SGDEA en el sector
+            público. Especializado en optimización de procesos, automatizaciones y mejora continua de plataformas
+            digitales.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button asChild className="bg-blue-600 hover:bg-blue-700">
@@ -55,14 +56,14 @@ export default function Home() {
           <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Sobre Mí</h2>
           <div className="bg-white p-6 rounded-lg shadow-md">
             <p className="text-lg text-gray-700 mb-4">
-              Como Tecnólogo en Análisis y Desarrollo de Software, he adquirido sólidas habilidades técnicas en
-              desarrollo web con JavaScript, HTML y CSS. Además, cuento con competencias en análisis de datos con Power
-              BI y gestión de bases de datos con MySQL.
+              Ingeniero de Sistemas y Tecnólogo en Análisis y Desarrollo de Software, con experiencia en administración
+              funcional de sistemas, soporte técnico y gestión del SGDEA en el sector público.
             </p>
             <p className="text-lg text-gray-700">
-              Más allá de mis conocimientos técnicos, poseo habilidades interpersonales que me permiten colaborar
-              efectivamente en equipos de trabajo. Mi enfoque en la resolución práctica de problemas también me ha dado
-              experiencia en liderazgo y gestión de proyectos técnicos.
+              Especializado en la optimización de procesos mediante parametrización, seguimiento operativo de
+              automatizaciones, atención de incidentes y mejora continua de plataformas digitales. Destacado por el
+              trabajo colaborativo, la resolución práctica de problemas y la implementación de soluciones tecnológicas
+              eficientes.
             </p>
           </div>
         </div>
@@ -72,28 +73,26 @@ export default function Home() {
       <section id="education" className="py-16 px-4 md:px-6">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Educación</h2>
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="grid gap-6 md:grid-cols-3">
+            <Card>
+              <CardContent className="p-6">
+                <h3 className="text-xl font-bold mb-2">Especialización en Transformación Digital</h3>
+                <p className="text-gray-500 mb-2">Corporación Unificada Nacional de Educación Superior (CUN)</p>
+                <p className="text-blue-600 font-medium">En curso</p>
+              </CardContent>
+            </Card>
             <Card>
               <CardContent className="p-6">
                 <h3 className="text-xl font-bold mb-2">Ingeniería de Sistemas</h3>
                 <p className="text-gray-500 mb-2">Corporación Unificada Nacional de Educación Superior (CUN)</p>
-                <p className="text-gray-700">En curso (9 Semestre)</p>
+                <p className="text-gray-700">2025</p>
               </CardContent>
             </Card>
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-xl font-bold mb-2">Tecnólogo Análisis y Desarrollo de Software</h3>
+                <h3 className="text-xl font-bold mb-2">Tecnólogo en Análisis y Desarrollo de Software</h3>
                 <p className="text-gray-500 mb-2">Centro de Electricidad, Electrónica y Telecomunicaciones (SENA)</p>
-                <p className="text-gray-700">2021 - 2024</p>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardContent className="p-6">
-                <h3 className="text-xl font-bold mb-2">
-                  Tecnólogo Supervisión de Redes de Distribución de Energía Eléctrica
-                </h3>
-                <p className="text-gray-500 mb-2">Centro Tecnológico de la Amazonia (SENA)</p>
-                <p className="text-gray-700">2010 - 2012</p>
+                <p className="text-gray-700">2024</p>
               </CardContent>
             </Card>
           </div>
@@ -103,15 +102,45 @@ export default function Home() {
       {/* Experience Section */}
       <section id="experience" className="py-16 px-4 md:px-6 bg-gray-50">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Experiencia Laboral</h2>
+          <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Experiencia Profesional</h2>
           <div className="space-y-6">
+            <Card>
+              <CardContent className="p-6">
+                <div className="flex flex-col md:flex-row md:justify-between mb-4">
+                  <h3 className="text-xl font-bold">Profesional 2</h3>
+                  <p className="text-gray-500">Diciembre 2025 - Julio 2026</p>
+                </div>
+                <p className="text-gray-700 font-medium mb-2">PGD - Procesos de Gestión Documental</p>
+                <p className="text-gray-700">
+                  Gestiona la administración funcional, parametrización y soporte integral del SGDEA en el Ministerio de
+                  Educación Nacional, asegurando el flujo operativo, la atención de PQRSDF y la implementación de
+                  requerimientos técnicos.
+                </p>
+              </CardContent>
+            </Card>
+            <Card>
+              <CardContent className="p-6">
+                <div className="flex flex-col md:flex-row md:justify-between mb-4">
+                  <h3 className="text-xl font-bold">
+                    Radicador en Comunicaciones Oficiales y Técnico en Gestión Documental
+                  </h3>
+                  <p className="text-gray-500 md:whitespace-nowrap md:ml-4">Abril 2025 - Noviembre 2025</p>
+                </div>
+                <p className="text-gray-700 font-medium mb-2">Consorcio PYSKAP - Colombia</p>
+                <p className="text-gray-700">
+                  Administra y da soporte al sistema SGDEA del Ministerio de Educación Nacional, gestionando su
+                  parametrización, atención a usuarios, generación de reportes y mejoras funcionales para optimizar la
+                  gestión documental institucional.
+                </p>
+              </CardContent>
+            </Card>
             <Card>
               <CardContent className="p-6">
                 <div className="flex flex-col md:flex-row md:justify-between mb-4">
                   <h3 className="text-xl font-bold">Desarrollador Junior</h3>
                   <p className="text-gray-500">Abril 2023 - Enero 2025</p>
                 </div>
-                <p className="text-gray-700 mb-2">PIXEL BI SAS - Colombia</p>
+                <p className="text-gray-700 font-medium mb-2">PIXEL BI SAS - Colombia</p>
                 <p className="text-gray-700">
                   Apoyo en el desarrollo de módulos básicos con PHP y Scriptcase, creación de interfaces simples con
                   JavaScript, HTML5 y CSS, y colaboración en consultas básicas de bases de datos. Participación en
@@ -120,59 +149,39 @@ export default function Home() {
                 </p>
               </CardContent>
             </Card>
-            <Card>
-              <CardContent className="p-6">
-                <div className="flex flex-col md:flex-row md:justify-between mb-4">
-                  <h3 className="text-xl font-bold">Tecnólogo Aux Administrativo</h3>
-                  <p className="text-gray-500">Julio 2022 - Marzo 2023</p>
-                </div>
-                <p className="text-gray-700 mb-2">APPLUS - Colombia (Proyecto Metro de Bogotá Calle 1° - Enel)</p>
-                <p className="text-gray-700">
-                  Acatar las indicaciones del director de proyecto para garantizar la ejecución de los trabajos
-                  programados. Realizar los informes relacionados con el trabajo ejecutado en campo, acatar con las
-                  tareas asignadas por la gerencia, jefe de proyectó y/o jefe Inmediato. Traslado de zona para realizar
-                  las tareas contratadas.
-                </p>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardContent className="p-6">
-                <div className="flex flex-col md:flex-row md:justify-between mb-4">
-                  <h3 className="text-xl font-bold">Tecnólogo Electricista</h3>
-                  <p className="text-gray-500">Marzo 2017 - Febrero 2021</p>
-                </div>
-                <p className="text-gray-700 mb-2">
-                  APPLUS - Colombia (Proyecto Servicio de avalúos Técnicos y otros estudios de terreno. Codensa- Enel)
-                </p>
-                <p className="text-gray-700">
-                  Elaboración de informes y edición planos eléctricos de los circuitos de MT y BT subterráneos y aéreos,
-                  con el fin de determinar posibles averías que afecten el buen funcionamiento. De igual manera a
-                  subestaciones MT para la programación de actividades por mantenimiento y/o rediseño.
-                </p>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardContent className="p-6">
-                <div className="flex flex-col md:flex-row md:justify-between mb-4">
-                  <h3 className="text-xl font-bold">Tecnólogo MT</h3>
-                  <p className="text-gray-500">Septiembre 2014 - Octubre 2016</p>
-                </div>
-                <p className="text-gray-700 mb-2">
-                  JM-SEDINKO - Colombia (Proyecto Diagnostico e inspecciones redes MT y BT- Codensa)
-                </p>
-                <p className="text-gray-700">
-                  Diagnostico e inspecciona visual a circuitos de Media y Baja tensión aéreo y subterráneos con el fin
-                  de determinar posibles averías que afecten el buen funcionamiento. De igual manera la inspección a
-                  subestaciones MT para la programación de actividades por mantenimiento.
-                </p>
-              </CardContent>
-            </Card>
           </div>
         </div>
       </section>
 
+      {/* Achievements Section */}
+      <section id="achievements" className="py-16 px-4 md:px-6">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Logros</h2>
+          <Card>
+            <CardContent className="p-6">
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
+                <h3 className="text-xl font-bold text-gray-900">Validador Masivas</h3>
+                <a
+                  href="https://validador-masivas.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-blue-600 hover:text-blue-700 hover:underline"
+                >
+                  validador-masivas.vercel.app
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+              </div>
+              <p className="text-gray-700">
+                Implementé una herramienta web de validación de archivos Excel (SGDEA-MEN) que optimizó la carga de
+                destinatarios, redujo errores y mejoró la eficiencia operativa del personal encargado.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
       {/* Skills Section */}
-      <section id="skills" className="py-16 px-4 md:px-6">
+      <section id="skills" className="py-16 px-4 md:px-6 bg-gray-50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Habilidades</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
@@ -195,48 +204,48 @@ export default function Home() {
           <h3 className="text-2xl font-bold mt-12 mb-6 text-center text-gray-900">Idiomas</h3>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100 text-center">
-              <p className="font-medium text-gray-800">Español (Nativo)</p>
+              <p className="font-medium text-gray-800">Español: Nativo</p>
             </div>
             <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100 text-center">
-              <p className="font-medium text-gray-800">English A1</p>
+              <p className="font-medium text-gray-800">Inglés: Básico (A1)</p>
             </div>
             <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100 text-center">
-              <p className="font-medium text-gray-800">Portugués A2</p>
+              <p className="font-medium text-gray-800">Portugués: Básico (A2)</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Documents Section */}
-      <section id="documents" className="py-16 px-4 md:px-6 bg-gray-50">
+      <section id="documents" className="py-16 px-4 md:px-6">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Documentos</h2>
+          <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Documentos y Certificaciones</h2>
           <Tabs defaultValue="diplomas" className="w-full">
             <TabsList className="grid w-full grid-cols-3">
               <TabsTrigger value="diplomas">Diplomas</TabsTrigger>
               <TabsTrigger value="experience">Experiencia Laboral</TabsTrigger>
-              <TabsTrigger value="courses">Cursos</TabsTrigger>
+              <TabsTrigger value="courses">Certificaciones y Cursos</TabsTrigger>
             </TabsList>
             <TabsContent value="diplomas" className="mt-6">
               <Card>
                 <CardContent className="p-6">
-                  <h3 className="text-xl font-bold mb-4">Diplomas y Certificaciones</h3>
+                  <h3 className="text-xl font-bold mb-4">Diplomas y Títulos Académicos</h3>
                   <ul className="space-y-4">
                     <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
-                      <h4 className="font-bold">Tecnólogo Análisis y Desarrollo de Software</h4>
-                      <p className="text-gray-700">Centro de Electricidad, Electrónica y Telecomunicaciones (SENA)</p>
+                      <h4 className="font-bold">Especialización en Transformación Digital</h4>
+                      <p className="text-gray-700">
+                        Corporación Unificada Nacional de Educación Superior (CUN) - En curso
+                      </p>
                     </li>
                     <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
-                      <h4 className="font-bold">Tecnólogo Supervisión de Redes de Distribución de Energía Eléctrica</h4>
-                      <p className="text-gray-700">Centro Tecnológico de la Amazonia (SENA)</p>
+                      <h4 className="font-bold">Ingeniería de Sistemas</h4>
+                      <p className="text-gray-700">Corporación Unificada Nacional de Educación Superior (CUN) - 2025</p>
                     </li>
                     <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
-                      <h4 className="font-bold">Diplomado Desarrollo aplicaciones Web</h4>
-                      <p className="text-gray-700">Universidad Sergio Arboleda (2023)</p>
-                    </li>
-                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
-                      <h4 className="font-bold">Diplomado Desarrollo de Software</h4>
-                      <p className="text-gray-700">Universidad Sergio Arboleda (2023)</p>
+                      <h4 className="font-bold">Tecnólogo en Análisis y Desarrollo de Software</h4>
+                      <p className="text-gray-700">
+                        Centro de Electricidad, Electrónica y Telecomunicaciones (SENA) - 2024
+                      </p>
                     </li>
                   </ul>
                 </CardContent>
@@ -248,20 +257,20 @@ export default function Home() {
                   <h3 className="text-xl font-bold mb-4">Certificados de Experiencia Laboral</h3>
                   <ul className="space-y-4">
                     <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
+                      <h4 className="font-bold">Profesional 2</h4>
+                      <p className="text-gray-700">
+                        PGD - Procesos de Gestión Documental (Diciembre 2025 - Julio 2026)
+                      </p>
+                    </li>
+                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
+                      <h4 className="font-bold">
+                        Radicador en Comunicaciones Oficiales y Técnico en Gestión Documental
+                      </h4>
+                      <p className="text-gray-700">Consorcio PYSKAP - Colombia (Abril 2025 - Noviembre 2025)</p>
+                    </li>
+                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
                       <h4 className="font-bold">Desarrollador Junior</h4>
                       <p className="text-gray-700">PIXEL BI SAS - Colombia (Abril 2023 - Enero 2025)</p>
-                    </li>
-                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
-                      <h4 className="font-bold">Tecnólogo Aux Administrativo</h4>
-                      <p className="text-gray-700">APPLUS - Colombia (Julio 2022 - Marzo 2023)</p>
-                    </li>
-                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
-                      <h4 className="font-bold">Tecnólogo Electricista</h4>
-                      <p className="text-gray-700">APPLUS - Colombia (Marzo 2017 - Febrero 2021)</p>
-                    </li>
-                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
-                      <h4 className="font-bold">Tecnólogo MT</h4>
-                      <p className="text-gray-700">JM-SEDINKO - Colombia (Septiembre 2014 - Octubre 2016)</p>
                     </li>
                   </ul>
                 </CardContent>
@@ -270,23 +279,31 @@ export default function Home() {
             <TabsContent value="courses" className="mt-6">
               <Card>
                 <CardContent className="p-6">
-                  <h3 className="text-xl font-bold mb-4">Cursos y Formación Adicional</h3>
+                  <h3 className="text-xl font-bold mb-4">Certificaciones y Cursos</h3>
                   <ul className="space-y-4">
-                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
-                      <h4 className="font-bold">Universidad de Antioquia (2022)</h4>
-                      <ul className="list-disc ml-5 mt-2">
-                        <li>Diplomado Desarrollo aplicaciones Web</li>
-                        <li>Diplomado Desarrollo de Software</li>
-                        <li>Diplomado Fundamentos de Programación en Java</li>
-                        <li>Diplomado Fundamentos de Programación en Python</li>
-                      </ul>
+                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                      <h4 className="font-bold">Diplomado virtual en Agentes de IA y Automatización con n8n</h4>
+                      <span className="text-sm text-gray-500">2026</span>
                     </li>
-                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100">
-                      <h4 className="font-bold">Servicio Nacional de Aprendizaje (SENA) - 2022</h4>
-                      <ul className="list-disc ml-5 mt-2">
-                        <li>Administración de Recursos Humanos</li>
-                        <li>Formulación de Proyecto</li>
-                      </ul>
+                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                      <h4 className="font-bold">Diplomado Big Data</h4>
+                      <span className="text-sm text-gray-500">2025</span>
+                    </li>
+                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                      <h4 className="font-bold">Curso en Análisis Exploratorio de Datos en Python</h4>
+                      <span className="text-sm text-gray-500">2025</span>
+                    </li>
+                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                      <h4 className="font-bold">Diplomado Web Full Stack</h4>
+                      <span className="text-sm text-gray-500">2024</span>
+                    </li>
+                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                      <h4 className="font-bold">Diplomado Desarrollo de Software y Aplicaciones Web</h4>
+                      <span className="text-sm text-gray-500">2023</span>
+                    </li>
+                    <li className="p-4 bg-white rounded-lg shadow-sm border border-gray-100 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                      <h4 className="font-bold">Curso en Construcción de Bases de Datos con MySQL</h4>
+                      <span className="text-sm text-gray-500">2023</span>
                     </li>
                   </ul>
                 </CardContent>
@@ -297,7 +314,7 @@ export default function Home() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-16 px-4 md:px-6">
+      <section id="contact" className="py-16 px-4 md:px-6 bg-gray-50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Contacto</h2>
           <div className="grid md:grid-cols-2 gap-8">
@@ -340,7 +357,9 @@ export default function Home() {
                         <polyline points="22,6 12,13 2,6"></polyline>
                       </svg>
                     </div>
-                    <span className="text-gray-700">JOMALLARU@GMAIL.COM</span>
+                    <a href="mailto:jomallaru@gmail.com" className="text-gray-700 hover:text-blue-600 transition-colors">
+                      jomallaru@gmail.com
+                    </a>
                   </li>
                   <li className="flex items-center">
                     <div className="w-8 h-8 mr-3 flex items-center justify-center rounded-full bg-blue-100 text-blue-600">
@@ -358,7 +377,14 @@ export default function Home() {
                         <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
                       </svg>
                     </div>
-                    <span className="text-gray-700">GITHUB.COM/JOMALLARU</span>
+                    <a
+                      href="https://github.com/JOMALLARU"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-700 hover:text-blue-600 transition-colors"
+                    >
+                      github.com/JOMALLARU
+                    </a>
                   </li>
                   <li className="flex items-center">
                     <div className="w-8 h-8 mr-3 flex items-center justify-center rounded-full bg-blue-100 text-blue-600">
@@ -377,7 +403,7 @@ export default function Home() {
                         <circle cx="12" cy="10" r="3"></circle>
                       </svg>
                     </div>
-                    <span className="text-gray-700">DG77B#123A-85 CS76, BOGOTA- COLOMBIA</span>
+                    <span className="text-gray-700">Bogotá, Colombia</span>
                   </li>
                 </ul>
               </CardContent>
@@ -428,7 +454,7 @@ export default function Home() {
       </section>
 
       {/* References Section */}
-      <section id="references" className="py-16 px-4 md:px-6 bg-gray-50">
+      <section id="references" className="py-16 px-4 md:px-6">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">Referencias Personales</h2>
           <div className="grid md:grid-cols-2 gap-6">
@@ -461,12 +487,13 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
               <h3 className="text-xl font-bold mb-4">Jonathan Llanos</h3>
-              <p className="text-gray-300">Tecnólogo en Análisis y Desarrollo de Software</p>
+              <p className="text-gray-300">Ingeniero de Sistemas y Tecnólogo en Análisis y Desarrollo de Software</p>
             </div>
             <div>
               <h3 className="text-xl font-bold mb-4">Contacto</h3>
-              <p className="text-gray-300 mb-2">JOMALLARU@GMAIL.COM</p>
-              <p className="text-gray-300">(+57) 317 8316091</p>
+              <p className="text-gray-300 mb-2">jomallaru@gmail.com</p>
+              <p className="text-gray-300 mb-2">(+57) 317 8316091</p>
+              <p className="text-gray-300">Bogotá, Colombia</p>
             </div>
             <div>
               <h3 className="text-xl font-bold mb-4">Redes Sociales</h3>

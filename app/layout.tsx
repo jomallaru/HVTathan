@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
   title: "Jonathan Manuel Llanos Ruiz - Portfolio",
-  description: "Tecnólogo en Análisis y Desarrollo de Software",
+  description: "Ingeniero de Sistemas y Tecnólogo en Análisis y Desarrollo de Software",
     generator: 'v0.dev'
 }
 

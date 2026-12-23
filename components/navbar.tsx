@@ -17,6 +17,7 @@ export function Navbar() {
     { name: "Sobre Mí", href: "#about" },
     { name: "Educación", href: "#education" },
     { name: "Experiencia", href: "#experience" },
+    { name: "Logros", href: "#achievements" },
     { name: "Habilidades", href: "#skills" },
     { name: "Documentos", href: "#documents" },
     { name: "Contacto", href: "#contact" },
